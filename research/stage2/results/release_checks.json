@@ -1,0 +1,43 @@
+{
+  "freeze_sha256": "109102ec5ac6cbbc2b6a3abfbff41d4c5544600ae82ba56ca53d4a11d60af6f2",
+  "model_arms": 17,
+  "folds": [
+    "fold1",
+    "fold2",
+    "fold3",
+    "holiday"
+  ],
+  "checkpoint_count": 68,
+  "scopes": {
+    "fold1": {
+      "windows": 22883,
+      "early_windows": 1150,
+      "events": 440,
+      "models_checked": 17
+    },
+    "fold2": {
+      "windows": 23069,
+      "early_windows": 1081,
+      "events": 422,
+      "models_checked": 17
+    },
+    "fold3": {
+      "windows": 23136,
+      "early_windows": 620,
+      "events": 241,
+      "models_checked": 17
+    },
+    "pooled_oof": {
+      "windows": 69088,
+      "early_windows": 2851,
+      "events": 1103,
+      "models_checked": 17
+    },
+    "holiday": {
+      "windows": 27098,
+      "early_windows": 255,
+      "events": 83,
+      "models_checked": 17
+    }
+  }
+}

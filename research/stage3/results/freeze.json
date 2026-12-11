@@ -1,0 +1,90 @@
+{
+  "files": {
+    "stage3/PROTOCOL.md": "c456abf08d07b5b9f5fb00cf8d3a36a8790a754e78312be89383b4694c7b1d52",
+    "stage3/run.py": "3241016098f47de814925e2b5a2a8308b32285978aa8f45bb5b382aa231175e5",
+    "stage3/policy.py": "c2f084447ad7ca152ffbee8f2e89b01077aef4aa6ae6618142396dafbf279f72",
+    "stage3/eval.py": "d1d1eb3d2f025edaaaa41bbe6cb7999c42b6a984a78b5dd228aff2075dc5e19f",
+    "stage2/results/freeze.json": "109102ec5ac6cbbc2b6a3abfbff41d4c5544600ae82ba56ca53d4a11d60af6f2",
+    "stage2/results/development/thresholds.csv": "75086730372b3c787080e99eee3b3fa76a763aae400e3e1451a0f5a877eee26e",
+    "stage2/results/stress/thresholds.csv": "c7a29f686d926f9f08e4d2be8d1ba9f62bbd7f3d084218ed397eecb3d97b22f2",
+    "stage2/eval_stage2.py": "0210a27cd24a410a44748b8496a1c628e7fb7dd436ab7fa20bc8009df1fac0ea",
+    "stage2/run.py": "591c629f6cbde54cce74734d3412b539bdaee0a8fd9b43e0fce3e386e5eb0e66",
+    "evaluation.py": "479796721edf4b0146baa4612deb4159069128973029a807d6b1bef8bef5aeae",
+    "budget_guard.py": "c5a42631a57781ae764d616b067b224ea6096dc03932fc9ff336e33edce4f5dc",
+    "results/event_thresholds.csv": "d651a2e2d18b13f9a9b084923949a7ff9232211b36980c04668478fe333b6d1a",
+    "followup/thresholds.csv": "16bed275b79571549c55456e8abf11b373d028c3528a46accaae70a37582c02d",
+    "followup/scores.csv.gz": "3914af29eccb611adce66aac60344ae58d3fd53eced11a92fc7c8d6932fa13d5",
+    "final_week/audit.json": "cd3a26fa467960e6d5f371d0b407903981c94f46aed4a0f7a41d0a5367ef12e2",
+    "final_week/run.json": "917524240ba766a4781318df5d3cff877d6e971f11047132effc01f7ca59fa00",
+    "final_week/metrics.csv": "e2d3d3439e7d42da96aeeb6a0f7b99e4cb2656215f4e0f29bc9d34d75e006501"
+  },
+  "holiday_expected_sha256": {
+    "data/final_week/activity.csv.gz": "12cff5f6f8d03311a8c2df1e839a31c634477975e74d984324efdac98d09ec24",
+    "final_week/scores.csv.gz": "6da185dd6c9654af87d9a19a1094286f800f9bd9e4455e6f6bbf915a34a84972"
+  },
+  "arms": {
+    "v2_fixed": [
+      "tcn_near_hazard",
+      "fixed"
+    ],
+    "v3_quantile": [
+      "tcn_near_hazard",
+      "quantile"
+    ],
+    "v3_feedback": [
+      "tcn_near_hazard",
+      "feedback"
+    ],
+    "rolling_calendar": [
+      "calendar",
+      "fixed"
+    ],
+    "calendar_feedback": [
+      "calendar",
+      "feedback"
+    ],
+    "v0_fixed": [
+      "archived_tcn",
+      "fixed"
+    ],
+    "calendar_fixed": [
+      "archived_calendar",
+      "fixed"
+    ]
+  },
+  "fold_boundaries": {
+    "fold1": [
+      "2013-11-25",
+      "2013-12-03",
+      "2013-12-10"
+    ],
+    "fold2": [
+      "2013-12-03",
+      "2013-12-10",
+      "2013-12-17"
+    ],
+    "fold3": [
+      "2013-12-10",
+      "2013-12-17",
+      "2013-12-24"
+    ],
+    "holiday": [
+      "2013-12-17",
+      "2013-12-24",
+      "2014-01-01"
+    ]
+  },
+  "seed": 20261210,
+  "original_study_manifest_sha256": "59eeb4459bcc4a5c4b2f86a01fb236bb11d05fd6b63da6070880a528a60b3be7",
+  "original_digests_for_edited_files": {
+    "stage3/PROTOCOL.md": "00501062c0cf5a55bd297d149806b20e883b641cb3363ad91cad530c0d79c0bb",
+    "stage3/run.py": "2499477834dd56807ef32e1fe9049a2f9c094b6e53444cb3526adb9799bf0b3b",
+    "stage3/policy.py": "49e08dbb42e240dc7a8cbece13393ac5cb88cb46ed28f6de3a10ef676ca96012",
+    "stage3/eval.py": "c238ff280dc5e855efec000c708a1660f8f80eb711a6446bd5ec76feceb89715",
+    "stage2/results/freeze.json": "27b70197c11cdeae912422e4a57082be1342d76d6265fd7085a6eac2594c890f",
+    "stage2/eval_stage2.py": "1a5005ba87bb51d4436dd589bea3671b323dc71e475fc7d9504cd27a0d6b25cb",
+    "stage2/run.py": "3fbe27099b715bf902ef4dbb38dacacf334022e7d2c49ef303b21437839c68de",
+    "evaluation.py": "37f77ec2def8d985fc1636eae3d8319b07222f7642288e49a4b83324ae6e2cdf",
+    "budget_guard.py": "7d4e77a14e9a7e19177d12957b9ffee8f49fd393b9967264bbba413f1d516d16"
+  }
+}

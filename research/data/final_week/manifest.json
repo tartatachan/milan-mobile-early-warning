@@ -1,0 +1,104 @@
+{
+  "source": "https://doi.org/10.7910/DVN/EGZHFV",
+  "version": "1.3",
+  "interval_minutes": 10,
+  "aggregation": "Sum nonmissing Internet activity (column 8) across country codes for each square and timestamp. All-null or absent cell-time stays missing; genuine numeric zeros retained.",
+  "spatial_sampling": "225 grid squares in nine 5x5 blocks, centered at row/column 25,50,75 on zero-based 100x100 grid; square ID = 100*row + col + 1.",
+  "first_local_date": "2013-12-24",
+  "last_local_date": "2013-12-31",
+  "timestamps": 1152,
+  "cells": 225,
+  "finite_entries": 257127,
+  "panel_sha256": "12cff5f6f8d03311a8c2df1e839a31c634477975e74d984324efdac98d09ec24",
+  "files": [
+    {
+      "local_date": "2013-12-24",
+      "source_id": 2674305,
+      "filename": "sms-call-internet-mi-2013-12-24.txt",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/2674305",
+      "bytes": 328653739,
+      "raw_md5": "6ea08442917409774e451d03ebd98332",
+      "output_sha256": "21b944273d926e8211354dce7a4c238555e6afaf38d11049eca8a09267135f54",
+      "timestamps": 144,
+      "finite_entries": 32177
+    },
+    {
+      "local_date": "2013-12-25",
+      "source_id": 2674304,
+      "filename": "sms-call-internet-mi-2013-12-25.txt",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/2674304",
+      "bytes": 324587326,
+      "raw_md5": "9ad51e1d206b52a54e3d6f95c31e1170",
+      "output_sha256": "e7cf389a3410801975fe9d8ca427f3d259ede51c1b2f6b7fa27bf52d2af85342",
+      "timestamps": 144,
+      "finite_entries": 32141
+    },
+    {
+      "local_date": "2013-12-26",
+      "source_id": 2674298,
+      "filename": "sms-call-internet-mi-2013-12-26.txt",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/2674298",
+      "bytes": 281115796,
+      "raw_md5": "ccca2ca9e50405eca22c508d4df6a57a",
+      "output_sha256": "72b7e029ef96f53e56296ee73031e19ad278cbab49e1142bcf20cf9bffe88bf5",
+      "timestamps": 144,
+      "finite_entries": 32137
+    },
+    {
+      "local_date": "2013-12-27",
+      "source_id": 2674297,
+      "filename": "sms-call-internet-mi-2013-12-27.txt",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/2674297",
+      "bytes": 303320719,
+      "raw_md5": "479e93d8b6c442f0dc44085c9984ad30",
+      "output_sha256": "6ca3017b3af6e2ac963f3b6c5294fcfc114de3dd461429073806ae96a4149b7f",
+      "timestamps": 144,
+      "finite_entries": 32145
+    },
+    {
+      "local_date": "2013-12-28",
+      "source_id": 2674296,
+      "filename": "sms-call-internet-mi-2013-12-28.txt",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/2674296",
+      "bytes": 285311365,
+      "raw_md5": "cd02c07e7c956b0abaee6495cf6fe830",
+      "output_sha256": "3e3516533dfc2797f046a867f1b1defc0892a07601c861db3f747ce1e8e400e9",
+      "timestamps": 144,
+      "finite_entries": 32123
+    },
+    {
+      "local_date": "2013-12-29",
+      "source_id": 2674317,
+      "filename": "sms-call-internet-mi-2013-12-29.txt",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/2674317",
+      "bytes": 277460259,
+      "raw_md5": "4d0cd54e39373db049374818174d67b9",
+      "output_sha256": "395625838e1b083bb7ba134e00bac24f6731327c080f0d26c6933458eda70927",
+      "timestamps": 144,
+      "finite_entries": 32124
+    },
+    {
+      "local_date": "2013-12-30",
+      "source_id": 2674299,
+      "filename": "sms-call-internet-mi-2013-12-30.txt",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/2674299",
+      "bytes": 300546933,
+      "raw_md5": "9230d450b47c0aa330fc97253f67810b",
+      "output_sha256": "d0c6775a858df7362b91702864414d39d6611a23a938e972ed2dc1cc58eeffaf",
+      "timestamps": 144,
+      "finite_entries": 32144
+    },
+    {
+      "local_date": "2013-12-31",
+      "source_id": 2674302,
+      "filename": "sms-call-internet-mi-2013-12-31.txt",
+      "url": "https://dataverse.harvard.edu/api/access/datafile/2674302",
+      "bytes": 324184533,
+      "raw_md5": "a1051476670422b415255f641adbe1e5",
+      "output_sha256": "1ca5c4c58fef14cdce0c506c02b289df9ff7f4d627c5006f28612ba91c778e15",
+      "timestamps": 144,
+      "finite_entries": 32136
+    }
+  ],
+  "download_endpoint": "https://dataverse.harvard.edu/api/access/datafile/"
+}

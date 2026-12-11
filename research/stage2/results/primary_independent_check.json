@@ -1,0 +1,260 @@
+{
+  "development_only": true,
+  "dates": "2013-12-03 through 2013-12-23",
+  "seed": 20261210,
+  "n_boot": 4000,
+  "block_days": 2,
+  "independence": "Reads the saved three calibrated-period/test probability bundles, observed activity panels and archived within-cell P95s. Training and its scores are shared. The independent checker implements future-window labels, percentile threshold selection, quota/cooldown replay, base-2 loss and paired stratified date draws without importing study evaluation or alarm code.",
+  "sha256": {
+    "data/activity.csv.gz": "d31975878d05155bfbd4a26349b9938c1d427a95a874544c17e6451655e54c6f",
+    "data/extension/activity.csv.gz": "99ccf3967a9eeac4b753abf73fb5c72482c0ce35d55f581fc099c587a821a67f",
+    "stage2/results/fold1/tree_dev.npz": "85d8f2e2130b33eaec5ddbc76972552e974cf7cfedabe996c3c0ee0217007041",
+    "stage2/results/fold2/tree_dev.npz": "27e09285fb8d176bce75f595e69248e41ef22d38f33c801d717a562433096b49",
+    "stage2/results/fold3/tree_dev.npz": "d99b2a3c82266dd2ab6441b9c1e4e150157efd596755201555f954ffce5ae2bf"
+  },
+  "metrics": [
+    {
+      "scope": "fold1",
+      "model": "tree_near_early",
+      "logloss_bits": 0.2462389782616733,
+      "early_hits": 19,
+      "false_alerts": 51,
+      "events": 440,
+      "grid_days": 168,
+      "threshold": 0.3887348161862385,
+      "valid_windows": 22883
+    },
+    {
+      "scope": "fold1",
+      "model": "tree_far_early",
+      "logloss_bits": 0.24547934083546347,
+      "early_hits": 14,
+      "false_alerts": 61,
+      "events": 440,
+      "grid_days": 168,
+      "threshold": 0.38423716874231706,
+      "valid_windows": 22883
+    },
+    {
+      "scope": "fold1",
+      "model": "tree_control_early",
+      "logloss_bits": 0.2471370193238947,
+      "early_hits": 21,
+      "false_alerts": 76,
+      "events": 440,
+      "grid_days": 168,
+      "threshold": 0.362513582557429,
+      "valid_windows": 22883
+    },
+    {
+      "scope": "fold2",
+      "model": "tree_near_early",
+      "logloss_bits": 0.2171494339604474,
+      "early_hits": 21,
+      "false_alerts": 52,
+      "events": 422,
+      "grid_days": 168,
+      "threshold": 0.3364573390684421,
+      "valid_windows": 23069
+    },
+    {
+      "scope": "fold2",
+      "model": "tree_far_early",
+      "logloss_bits": 0.21721394405101782,
+      "early_hits": 19,
+      "false_alerts": 48,
+      "events": 422,
+      "grid_days": 168,
+      "threshold": 0.3480446723018462,
+      "valid_windows": 23069
+    },
+    {
+      "scope": "fold2",
+      "model": "tree_control_early",
+      "logloss_bits": 0.21624530175009785,
+      "early_hits": 21,
+      "false_alerts": 48,
+      "events": 422,
+      "grid_days": 168,
+      "threshold": 0.3336396693130484,
+      "valid_windows": 23069
+    },
+    {
+      "scope": "fold3",
+      "model": "tree_near_early",
+      "logloss_bits": 0.15304218867257707,
+      "early_hits": 6,
+      "false_alerts": 56,
+      "events": 241,
+      "grid_days": 168,
+      "threshold": 0.25796667836006687,
+      "valid_windows": 23136
+    },
+    {
+      "scope": "fold3",
+      "model": "tree_far_early",
+      "logloss_bits": 0.15225968478714927,
+      "early_hits": 8,
+      "false_alerts": 54,
+      "events": 241,
+      "grid_days": 168,
+      "threshold": 0.271758944193497,
+      "valid_windows": 23136
+    },
+    {
+      "scope": "fold3",
+      "model": "tree_control_early",
+      "logloss_bits": 0.1528937317927863,
+      "early_hits": 5,
+      "false_alerts": 60,
+      "events": 241,
+      "grid_days": 168,
+      "threshold": 0.2656573002306162,
+      "valid_windows": 23136
+    },
+    {
+      "scope": "pooled_oof",
+      "model": "tree_near_early",
+      "logloss_bits": 0.20531627646949072,
+      "valid_windows": 69088,
+      "early_hits": 46,
+      "false_alerts": 159,
+      "events": 1103,
+      "grid_days": 504
+    },
+    {
+      "scope": "pooled_oof",
+      "model": "tree_far_early",
+      "logloss_bits": 0.20482417060685393,
+      "valid_windows": 69088,
+      "early_hits": 41,
+      "false_alerts": 163,
+      "events": 1103,
+      "grid_days": 504
+    },
+    {
+      "scope": "pooled_oof",
+      "model": "tree_control_early",
+      "logloss_bits": 0.20526211003386396,
+      "valid_windows": 69088,
+      "early_hits": 47,
+      "false_alerts": 184,
+      "events": 1103,
+      "grid_days": 504
+    }
+  ],
+  "paired_contrasts": [
+    {
+      "scope": "fold1",
+      "arm_A": "tree_near_early",
+      "arm_B": "tree_far_early",
+      "loss_B_minus_A_bits": -0.0007596374262097739,
+      "lo95": -0.0024593503901576843,
+      "hi95": 0.0006105682610538542
+    },
+    {
+      "scope": "fold1",
+      "arm_A": "tree_near_early",
+      "arm_B": "tree_control_early",
+      "loss_B_minus_A_bits": 0.000898041062221453,
+      "lo95": -0.0005810121553210102,
+      "hi95": 0.0022842842049958447
+    },
+    {
+      "scope": "fold1",
+      "arm_A": "tree_far_early",
+      "arm_B": "tree_control_early",
+      "loss_B_minus_A_bits": 0.0016576784884312268,
+      "lo95": 0.0005844981442906733,
+      "hi95": 0.002562141723901712
+    },
+    {
+      "scope": "fold2",
+      "arm_A": "tree_near_early",
+      "arm_B": "tree_far_early",
+      "loss_B_minus_A_bits": 6.451009057041163e-05,
+      "lo95": -0.0010129535066430923,
+      "hi95": 0.0011237804314496369
+    },
+    {
+      "scope": "fold2",
+      "arm_A": "tree_near_early",
+      "arm_B": "tree_control_early",
+      "loss_B_minus_A_bits": -0.0009041322103495735,
+      "lo95": -0.0013801362557709497,
+      "hi95": -0.0004766978231479258
+    },
+    {
+      "scope": "fold2",
+      "arm_A": "tree_far_early",
+      "arm_B": "tree_control_early",
+      "loss_B_minus_A_bits": -0.000968642300919985,
+      "lo95": -0.0020383760136154106,
+      "hi95": 0.0003287012859275166
+    },
+    {
+      "scope": "fold3",
+      "arm_A": "tree_near_early",
+      "arm_B": "tree_far_early",
+      "loss_B_minus_A_bits": -0.0007825038854278536,
+      "lo95": -0.0014308036883808066,
+      "hi95": -0.00011221462913189483
+    },
+    {
+      "scope": "fold3",
+      "arm_A": "tree_near_early",
+      "arm_B": "tree_control_early",
+      "loss_B_minus_A_bits": -0.00014845687979079037,
+      "lo95": -0.0011139542201208648,
+      "hi95": 0.0008617236171732076
+    },
+    {
+      "scope": "fold3",
+      "arm_A": "tree_far_early",
+      "arm_B": "tree_control_early",
+      "loss_B_minus_A_bits": 0.0006340470056370632,
+      "lo95": -0.0003564286414059715,
+      "hi95": 0.0020538203452549015
+    },
+    {
+      "scope": "pooled_oof",
+      "arm_A": "tree_near_early",
+      "arm_B": "tree_far_early",
+      "loss_B_minus_A_bits": -0.0004921058626367568,
+      "lo95": -0.0011815819280018302,
+      "hi95": 0.00017420504808223066
+    },
+    {
+      "scope": "pooled_oof",
+      "arm_A": "tree_near_early",
+      "arm_B": "tree_control_early",
+      "loss_B_minus_A_bits": -5.416643562674455e-05,
+      "lo95": -0.0006551703818574828,
+      "hi95": 0.0005347560428525555
+    },
+    {
+      "scope": "pooled_oof",
+      "arm_A": "tree_far_early",
+      "arm_B": "tree_control_early",
+      "loss_B_minus_A_bits": 0.0004379394270100122,
+      "lo95": -0.00020616423829645887,
+      "hi95": 0.0011175140582596848
+    }
+  ],
+  "sign": "loss(B) minus loss(A), in bits per valid origin.",
+  "cross_check": {
+    "verified": true,
+    "development_only": true,
+    "metric_rows_verified": 12,
+    "paired_point_rows_verified": 12,
+    "interval_rows_available_and_verified": 8,
+    "max_abs_logloss_error_bits": 1.6653345369377348e-16,
+    "max_abs_interval_or_gain_error_bits": 4.930951480464074e-16,
+    "verified_integer_counts": "all rows exact on events, early hits, false alerts, evaluable origins, grid days",
+    "main_artifacts_sha256": {
+      "metrics.csv": "c5b7884cb5170ef1484e94b8aa3978b6c90f06c5e78f89542bdab09c8e29122f",
+      "contrasts.csv": "6851275a2c2078b077b969e0f11b42322d0329b87b0df4088501ec447752606f",
+      "thresholds.csv": "75086730372b3c787080e99eee3b3fa76a763aae400e3e1451a0f5a877eee26e"
+    }
+  }
+}

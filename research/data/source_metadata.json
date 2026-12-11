@@ -1,0 +1,433 @@
+{
+  "source": "https://doi.org/10.7910/DVN/EGZHFV",
+  "version": "1.3",
+  "files": [
+    {
+      "id": 2674255,
+      "filename": "sms-call-internet-mi-2013-11-01.txt",
+      "filesize": 322874887,
+      "md5": "658c49f8e3c7910bd3bb2bafbf62cdce",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/AKDGBV"
+    },
+    {
+      "id": 2674265,
+      "filename": "sms-call-internet-mi-2013-11-02.txt",
+      "filesize": 315164060,
+      "md5": "d90f3512c4f278f78d875fb49fcb7191",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/FQTYVL"
+    },
+    {
+      "id": 2674273,
+      "filename": "sms-call-internet-mi-2013-11-03.txt",
+      "filesize": 313058344,
+      "md5": "71bde0827182bb45ce6f4c708fe6b42e",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/NI14QO"
+    },
+    {
+      "id": 2674282,
+      "filename": "sms-call-internet-mi-2013-11-04.txt",
+      "filesize": 361097689,
+      "md5": "151f85ab92fc0fea449ff19cb7e50a0a",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/QFZVMF"
+    },
+    {
+      "id": 2674279,
+      "filename": "sms-call-internet-mi-2013-11-05.txt",
+      "filesize": 372894401,
+      "md5": "f8f22dfdce95bf66d6fa9f699afbdf5e",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/QV9HJT"
+    },
+    {
+      "id": 2674283,
+      "filename": "sms-call-internet-mi-2013-11-06.txt",
+      "filesize": 374625924,
+      "md5": "1c4e7de6a559357560927796b5c63c06",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/PRMMSV"
+    },
+    {
+      "id": 2674271,
+      "filename": "sms-call-internet-mi-2013-11-07.txt",
+      "filesize": 373036285,
+      "md5": "dc0fac4c7fccb4c3328a77f450230c5c",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/2Y4LKT"
+    },
+    {
+      "id": 2674261,
+      "filename": "sms-call-internet-mi-2013-11-08.txt",
+      "filesize": 376123111,
+      "md5": "e2c02fde5673256145b29eb73321ca12",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/YCTXRD"
+    },
+    {
+      "id": 2674268,
+      "filename": "sms-call-internet-mi-2013-11-09.txt",
+      "filesize": 332440742,
+      "md5": "ceee41ef748750475d57f16770b0abe0",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/PKISP4"
+    },
+    {
+      "id": 2674259,
+      "filename": "sms-call-internet-mi-2013-11-10.txt",
+      "filesize": 314441422,
+      "md5": "4b7a506876b06565272af93048aa54b8",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/3OFQ3K"
+    },
+    {
+      "id": 2674272,
+      "filename": "sms-call-internet-mi-2013-11-11.txt",
+      "filesize": 351945243,
+      "md5": "748eee94e1924f95d323f3df1dd6f009",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/RPEY0M"
+    },
+    {
+      "id": 2674284,
+      "filename": "sms-call-internet-mi-2013-11-12.txt",
+      "filesize": 358347374,
+      "md5": "e70f999b213bfe38b36c956cf0d1daf4",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/LLFRD1"
+    },
+    {
+      "id": 2674257,
+      "filename": "sms-call-internet-mi-2013-11-13.txt",
+      "filesize": 362539357,
+      "md5": "f9d8e9e15d3b0ed82792dd9fb77f1ec2",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/IBPQTZ"
+    },
+    {
+      "id": 2674267,
+      "filename": "sms-call-internet-mi-2013-11-14.txt",
+      "filesize": 363552765,
+      "md5": "7b8e81a994c7c3f0d17338e42be76944",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/9P9EWQ"
+    },
+    {
+      "id": 2674281,
+      "filename": "sms-call-internet-mi-2013-11-15.txt",
+      "filesize": 364814415,
+      "md5": "51a465a1b72ec28cfa34cd27ecd40cb2",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/HOFKRL"
+    },
+    {
+      "id": 2674256,
+      "filename": "sms-call-internet-mi-2013-11-16.txt",
+      "filesize": 321048116,
+      "md5": "f319979979e14164667d7606a3d11c57",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/H3YMYZ"
+    },
+    {
+      "id": 2674266,
+      "filename": "sms-call-internet-mi-2013-11-17.txt",
+      "filesize": 307197776,
+      "md5": "c66a2d9873ef54812a4a17444cba7451",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/55XYHB"
+    },
+    {
+      "id": 2674260,
+      "filename": "sms-call-internet-mi-2013-11-18.txt",
+      "filesize": 348325345,
+      "md5": "3455490d465be13d6a107e5982672008",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/L22PFF"
+    },
+    {
+      "id": 2674280,
+      "filename": "sms-call-internet-mi-2013-11-19.txt",
+      "filesize": 356545029,
+      "md5": "f9d64c99a62e560e754dbe40c0510786",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/U6DYWF"
+    },
+    {
+      "id": 2674263,
+      "filename": "sms-call-internet-mi-2013-11-20.txt",
+      "filesize": 360144384,
+      "md5": "ea4904a581e9a829cebf2fdbaf679f25",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/CRISZS"
+    },
+    {
+      "id": 2674276,
+      "filename": "sms-call-internet-mi-2013-11-21.txt",
+      "filesize": 358700264,
+      "md5": "d2943e3d4f31a5d8f7575796d3b47368",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/WJREQT"
+    },
+    {
+      "id": 2674269,
+      "filename": "sms-call-internet-mi-2013-11-22.txt",
+      "filesize": 360316105,
+      "md5": "07a02618f46af85618247104bc46e974",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/HTNCRU"
+    },
+    {
+      "id": 2674277,
+      "filename": "sms-call-internet-mi-2013-11-23.txt",
+      "filesize": 317406788,
+      "md5": "c0f44412f4d49cd7fa0edfff31ecd887",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/BTVVJV"
+    },
+    {
+      "id": 2674258,
+      "filename": "sms-call-internet-mi-2013-11-24.txt",
+      "filesize": 303987293,
+      "md5": "8bffcfdffdfa73a18c9bcc64bf1de2b5",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/FAEMQY"
+    },
+    {
+      "id": 2674262,
+      "filename": "sms-call-internet-mi-2013-11-25.txt",
+      "filesize": 345276784,
+      "md5": "9865c11cbfc3c907f8bce2eaa10f448c",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/H2GANF"
+    },
+    {
+      "id": 2674270,
+      "filename": "sms-call-internet-mi-2013-11-26.txt",
+      "filesize": 352033486,
+      "md5": "9a878cf4c279094446e5fb8f009f99bc",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/K3HKYJ"
+    },
+    {
+      "id": 2674274,
+      "filename": "sms-call-internet-mi-2013-11-27.txt",
+      "filesize": 349777785,
+      "md5": "a7d1abf21b6b11aa1725588d16d95c1f",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/W3CO63"
+    },
+    {
+      "id": 2674278,
+      "filename": "sms-call-internet-mi-2013-11-28.txt",
+      "filesize": 350899256,
+      "md5": "b47f3fa389889b9c804039c75968d85d",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/USN8VG"
+    },
+    {
+      "id": 2674264,
+      "filename": "sms-call-internet-mi-2013-11-29.txt",
+      "filesize": 351607243,
+      "md5": "4ee896fb8afb2fb1d7569119533d75c0",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/F0OLZ1"
+    },
+    {
+      "id": 2674275,
+      "filename": "sms-call-internet-mi-2013-11-30.txt",
+      "filesize": 311422116,
+      "md5": "54ae3a2aeb373d3cbd031ba32dc8e778",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/WQBU9X"
+    },
+    {
+      "id": 2674292,
+      "filename": "sms-call-internet-mi-2013-12-01.txt",
+      "filesize": 298715145,
+      "md5": "785eed3199d70341ad3eb427ab157297",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/E6YVPO"
+    },
+    {
+      "id": 2674287,
+      "filename": "sms-call-internet-mi-2013-12-02.txt",
+      "filesize": 341919663,
+      "md5": "6ad0d9bc559c22efbfe1bfe33619b393",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/YK8XB8"
+    },
+    {
+      "id": 2674294,
+      "filename": "sms-call-internet-mi-2013-12-03.txt",
+      "filesize": 353947238,
+      "md5": "a253615038abf0e191a1d3bb03d26aa2",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/1MIYTI"
+    },
+    {
+      "id": 2674307,
+      "filename": "sms-call-internet-mi-2013-12-04.txt",
+      "filesize": 352032545,
+      "md5": "e4abdf54f50618a0d8fcf2db1cf18817",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/ZQHTRZ"
+    },
+    {
+      "id": 2674291,
+      "filename": "sms-call-internet-mi-2013-12-05.txt",
+      "filesize": 353519447,
+      "md5": "42004492d87a1b76a91ad2e6b2e89f52",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/EBJVOL"
+    },
+    {
+      "id": 2674295,
+      "filename": "sms-call-internet-mi-2013-12-06.txt",
+      "filesize": 354028475,
+      "md5": "6a236e67403ced6fa303f603dd0b80e6",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/IIMXWG"
+    },
+    {
+      "id": 2674301,
+      "filename": "sms-call-internet-mi-2013-12-07.txt",
+      "filesize": 307172220,
+      "md5": "07e1b99c3cea4adf0ce07028ebbff601",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/UDNIW5"
+    },
+    {
+      "id": 2674311,
+      "filename": "sms-call-internet-mi-2013-12-08.txt",
+      "filesize": 293663723,
+      "md5": "aa44fac0820e01a5c0268df7f4547cb0",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/FG2IDF"
+    },
+    {
+      "id": 2674313,
+      "filename": "sms-call-internet-mi-2013-12-09.txt",
+      "filesize": 338963272,
+      "md5": "dc35aa2f908f60e6fc45663379b57dc8",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/ZKH5WK"
+    },
+    {
+      "id": 2674309,
+      "filename": "sms-call-internet-mi-2013-12-10.txt",
+      "filesize": 349269739,
+      "md5": "89f524e4039f111c2b0eec8667b9c33b",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/BNL3A2"
+    },
+    {
+      "id": 2674314,
+      "filename": "sms-call-internet-mi-2013-12-11.txt",
+      "filesize": 351378560,
+      "md5": "cd7581d7d586c4741866976c5946481b",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/WXOD34"
+    },
+    {
+      "id": 2674310,
+      "filename": "sms-call-internet-mi-2013-12-12.txt",
+      "filesize": 353930588,
+      "md5": "79adf11aa1acb2863a44cfbc601a6ba6",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/DXU53O"
+    },
+    {
+      "id": 2674315,
+      "filename": "sms-call-internet-mi-2013-12-13.txt",
+      "filesize": 351454734,
+      "md5": "07d9d9b536ad330841c60659e39f09c0",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/KE2NCB"
+    },
+    {
+      "id": 2674293,
+      "filename": "sms-call-internet-mi-2013-12-14.txt",
+      "filesize": 310080286,
+      "md5": "ad7ab3089c14b110786d86f8a9be4c91",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/NZHLKQ"
+    },
+    {
+      "id": 2674306,
+      "filename": "sms-call-internet-mi-2013-12-15.txt",
+      "filesize": 296653479,
+      "md5": "c227bcd0c387de3d88c3b52fff1512ca",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/18BSYJ"
+    },
+    {
+      "id": 2674289,
+      "filename": "sms-call-internet-mi-2013-12-16.txt",
+      "filesize": 342672644,
+      "md5": "ccd799e2f437f7229fbea070f22c7ea3",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/WNPQT8"
+    },
+    {
+      "id": 2674316,
+      "filename": "sms-call-internet-mi-2013-12-17.txt",
+      "filesize": 351108029,
+      "md5": "0c4d4cafc22cb209e2acb88782438482",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/TQKDHL"
+    },
+    {
+      "id": 2674312,
+      "filename": "sms-call-internet-mi-2013-12-18.txt",
+      "filesize": 350956602,
+      "md5": "cf67bd1a84432cc6b4800488d2c5d166",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/LYTAHH"
+    },
+    {
+      "id": 2674286,
+      "filename": "sms-call-internet-mi-2013-12-19.txt",
+      "filesize": 356429243,
+      "md5": "4dc65086f76e8ec6eb08f9dee4f60586",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/SNNX8A"
+    },
+    {
+      "id": 2674288,
+      "filename": "sms-call-internet-mi-2013-12-20.txt",
+      "filesize": 349357045,
+      "md5": "4b8b24622a83d0a0944155a429411cab",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/K9VO39"
+    },
+    {
+      "id": 2674303,
+      "filename": "sms-call-internet-mi-2013-12-21.txt",
+      "filesize": 313594501,
+      "md5": "c3acc3d3cf7f946f32b283bfb823af8a",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/WD8UQP"
+    },
+    {
+      "id": 2674308,
+      "filename": "sms-call-internet-mi-2013-12-22.txt",
+      "filesize": 301004169,
+      "md5": "355c8c198af7e372ba9e3d7b7f01a3b5",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/SUPGRL"
+    },
+    {
+      "id": 2674290,
+      "filename": "sms-call-internet-mi-2013-12-23.txt",
+      "filesize": 326617616,
+      "md5": "1dd238f0b3111d75c9bae8654617db18",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/0ZG58Q"
+    },
+    {
+      "id": 2674305,
+      "filename": "sms-call-internet-mi-2013-12-24.txt",
+      "filesize": 328653739,
+      "md5": "6ea08442917409774e451d03ebd98332",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/E3QKMV"
+    },
+    {
+      "id": 2674304,
+      "filename": "sms-call-internet-mi-2013-12-25.txt",
+      "filesize": 324587326,
+      "md5": "9ad51e1d206b52a54e3d6f95c31e1170",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/7PVIDU"
+    },
+    {
+      "id": 2674298,
+      "filename": "sms-call-internet-mi-2013-12-26.txt",
+      "filesize": 281115796,
+      "md5": "ccca2ca9e50405eca22c508d4df6a57a",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/DTGGNB"
+    },
+    {
+      "id": 2674297,
+      "filename": "sms-call-internet-mi-2013-12-27.txt",
+      "filesize": 303320719,
+      "md5": "479e93d8b6c442f0dc44085c9984ad30",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/CHMXCV"
+    },
+    {
+      "id": 2674296,
+      "filename": "sms-call-internet-mi-2013-12-28.txt",
+      "filesize": 285311365,
+      "md5": "cd02c07e7c956b0abaee6495cf6fe830",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/EDBCFK"
+    },
+    {
+      "id": 2674317,
+      "filename": "sms-call-internet-mi-2013-12-29.txt",
+      "filesize": 277460259,
+      "md5": "4d0cd54e39373db049374818174d67b9",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/ACE7WE"
+    },
+    {
+      "id": 2674299,
+      "filename": "sms-call-internet-mi-2013-12-30.txt",
+      "filesize": 300546933,
+      "md5": "9230d450b47c0aa330fc97253f67810b",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/HUBL6X"
+    },
+    {
+      "id": 2674302,
+      "filename": "sms-call-internet-mi-2013-12-31.txt",
+      "filesize": 324184533,
+      "md5": "a1051476670422b415255f641adbe1e5",
+      "persistentId": "doi:10.7910/DVN/EGZHFV/9CDPTV"
+    }
+  ]
+}

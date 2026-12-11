@@ -1,0 +1,21 @@
+{
+  "source": {
+    "data/activity.csv.gz": "d31975878d05155bfbd4a26349b9938c1d427a95a874544c17e6451655e54c6f",
+    "data/extension/activity.csv.gz": "99ccf3967a9eeac4b753abf73fb5c72482c0ce35d55f581fc099c587a821a67f",
+    "data/final_week/activity.csv.gz": "12cff5f6f8d03311a8c2df1e839a31c634477975e74d984324efdac98d09ec24"
+  },
+  "model_sha256": "e75f2031909f23f3aae8b5982f1ec7a47a306cea6e8976c3a741e70175945fd1",
+  "thresholds": {
+    "tcn": 0.2692145675420761,
+    "calendar": 0.41744388873392746
+  },
+  "cutoff_file": "results/event_thresholds.csv",
+  "primary": "guarded",
+  "nominal_cells": 24,
+  "history_identical": true,
+  "rows_history_checked": 100224,
+  "dates": [
+    "2013-12-24",
+    "2013-12-31"
+  ]
+}

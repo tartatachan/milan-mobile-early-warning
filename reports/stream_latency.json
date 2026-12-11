@@ -1,0 +1,123 @@
+{
+  "environment": {
+    "numpy": "2.2.6",
+    "torch": "2.14.1",
+    "device": "cpu",
+    "torch_threads": 1,
+    "torch_interop_threads": 1,
+    "deterministic_algorithms": true
+  },
+  "configuration": {
+    "fold": "holiday",
+    "model": "tcn_near_hazard",
+    "policy": "v3_feedback",
+    "zone": "Europe/Rome",
+    "calibration_start": "2013-12-17",
+    "start": "2013-12-24",
+    "end_exclusive": "2014-01-01",
+    "tick_minutes": 10,
+    "threads": 1
+  },
+  "sampled_input_cells": 225,
+  "targets": 24,
+  "evaluation_bins": 1152,
+  "days": 8,
+  "warmup_telemetry_bins": 1043,
+  "calibration_bins": 1008,
+  "calibration_initial_tail": 0.006813654473017023,
+  "timing_scope": "Per completed bin, from reading an in-memory row through feature extraction, inference, feedback, settlement and alert selection. Loading files, warming history, checking results and writing measurements are outside the timer.",
+  "historical_calibration": "Calibration uses saved predictions from 17\u201323 December. Each forecast from 24\u201331 December uses that bin\u2019s raw activity and preceding history.",
+  "parameter_count": 2970,
+  "checkpoint_sha256": "558c1841efa600d70e3bbf88d237673a2fa7c7e8479e6a78c3a835a36994f02f",
+  "latency": {
+    "clock": "perf_counter_ns",
+    "unit": "milliseconds per 225-cell input / 24-target decision",
+    "percentiles": "empirical linear interpolation across the consecutive deployment bins",
+    "overall": {
+      "ticks": 1152,
+      "mean_ms": 1.406116890625,
+      "p50_ms": 1.375458,
+      "p95_ms": 1.5618583000000001,
+      "p99_ms": 1.936408340000001,
+      "max_ms": 4.39025
+    },
+    "non_hour_boundary": {
+      "ticks": 960,
+      "mean_ms": 1.3832059843750002,
+      "p50_ms": 1.3632705,
+      "p95_ms": 1.5092809,
+      "p99_ms": 1.7899779399999975,
+      "max_ms": 4.39025
+    },
+    "hour_boundary": {
+      "ticks": 192,
+      "mean_ms": 1.5206714218750002,
+      "p50_ms": 1.4729995,
+      "p95_ms": 1.6670833999999999,
+      "p99_ms": 2.336483880000006,
+      "max_ms": 4.130375
+    },
+    "daily_feedback_hour": {
+      "ticks": 7,
+      "mean_ms": 1.4698924285714285,
+      "p50_ms": 1.458125,
+      "p95_ms": 1.5453622999999999,
+      "p99_ms": 1.54667246,
+      "max_ms": 1.547
+    },
+    "feature_extraction": {
+      "ticks": 1152,
+      "mean_ms": 0.07990765625,
+      "p50_ms": 0.07675,
+      "p95_ms": 0.09556440000000004,
+      "p99_ms": 0.13332767,
+      "max_ms": 0.288833
+    },
+    "hazard_inference": {
+      "ticks": 1152,
+      "mean_ms": 1.281696704861111,
+      "p50_ms": 1.2649375,
+      "p95_ms": 1.3930519,
+      "p99_ms": 1.62602492,
+      "max_ms": 3.656084
+    },
+    "alert_policy": {
+      "ticks": 1152,
+      "mean_ms": 0.04451252951388889,
+      "p50_ms": 0.018167,
+      "p95_ms": 0.14626455000000005,
+      "p99_ms": 0.20356341000000006,
+      "max_ms": 2.998625
+    },
+    "policy_hour_boundary": {
+      "ticks": 192,
+      "mean_ms": 0.15391036979166667,
+      "p50_ms": 0.1332505,
+      "p95_ms": 0.20943749999999994,
+      "p99_ms": 0.23654728000000022,
+      "max_ms": 2.760958
+    }
+  },
+  "parity": {
+    "probabilities_compared": 27648,
+    "max_abs_probability_error": 3.5762786865234375e-07,
+    "mean_abs_probability_error": 5.158923428367686e-09,
+    "absolute_probability_tolerance": 1e-06,
+    "identical_alert_timestamp_cell_keys": true,
+    "identical_ledger_outcomes": true,
+    "hourly_thresholds_checked": 192,
+    "max_abs_hourly_threshold_error": 1.4957713204144518e-07,
+    "archived_metrics_reproduced": {
+      "alerts": 80,
+      "events": 83,
+      "early_hits": 6,
+      "hits": 16,
+      "false_alerts": 64,
+      "censored": 0,
+      "grid_days": 192,
+      "evaluable_origins": 27098,
+      "early_recall": 0.07228915662650602,
+      "false_alerts_per_grid_day": 0.3333333333333333
+    }
+  }
+}

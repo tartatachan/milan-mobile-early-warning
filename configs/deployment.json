@@ -1,0 +1,11 @@
+{
+  "fold": "holiday",
+  "model": "tcn_near_hazard",
+  "policy": "v3_feedback",
+  "zone": "Europe/Rome",
+  "calibration_start": "2013-12-17",
+  "start": "2013-12-24",
+  "end_exclusive": "2014-01-01",
+  "tick_minutes": 10,
+  "threads": 1
+}

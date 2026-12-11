@@ -1,0 +1,118 @@
+{
+  "audit_data": "2013-11-01 through 2013-11-18 local; no December inputs",
+  "matching_normalization": "2013-11-01 through 2013-11-16, 2304 ten-minute bins",
+  "rows": 62208,
+  "columns": [
+    "local_level",
+    "local_lag1",
+    "local_lag3",
+    "local_lag6",
+    "local_lag144",
+    "local_lag1008",
+    "local_mean6",
+    "local_sd6",
+    "local_mean18",
+    "local_delta3",
+    "local_train_mean_log",
+    "local_clock_sin",
+    "local_clock_cos",
+    "local_weekday",
+    "residual_slot_mean7d",
+    "residual_slot_sd7d",
+    "residual_delta",
+    "residual_z",
+    "residual_delta_lag1",
+    "residual_z_lag1",
+    "macro_level_lag1",
+    "macro_level_lag3",
+    "macro_level_lag6",
+    "macro_delta_lag1_3",
+    "macro_mean6_lag1",
+    "macro_sd6_lag1",
+    "macro_coverage_lag1",
+    "macro_level",
+    "macro_delta",
+    "near_level_lag1",
+    "near_level_lag3",
+    "near_level_lag6",
+    "near_delta_lag1_3",
+    "near_mean6_lag1",
+    "near_sd6_lag1",
+    "near_spread_lag1",
+    "near_gradient_lag1",
+    "near_coverage_lag1",
+    "far_level_lag1",
+    "far_level_lag3",
+    "far_level_lag6",
+    "far_delta_lag1_3",
+    "far_mean6_lag1",
+    "far_sd6_lag1",
+    "far_spread_lag1",
+    "far_gradient_lag1",
+    "far_coverage_lag1",
+    "now_near_level",
+    "now_near_delta",
+    "now_near_spread",
+    "now_near_gradient",
+    "now_near_coverage",
+    "now_far_level",
+    "now_far_delta",
+    "now_far_spread",
+    "now_far_gradient",
+    "now_far_coverage"
+  ],
+  "cells": 24,
+  "sampled_cells": 225,
+  "directed_matches": 142,
+  "near_count_range": [
+    3,
+    8
+  ],
+  "minimum_far_manhattan": 22,
+  "match_bias_metrics": {
+    "matching_cost": {
+      "matched_median": 0.20804914413732398,
+      "median_of_candidate_medians": 2.2898496432720563
+    },
+    "abs_z_mean_gap": {
+      "matched_median": 0.155400140339373,
+      "median_of_candidate_medians": 0.9346083077473422
+    },
+    "abs_z_sd_gap": {
+      "matched_median": 0.23703875849356282,
+      "median_of_candidate_medians": 0.4710452265066116
+    },
+    "hourly_shape_rmse": {
+      "matched_median": 0.287544527173631,
+      "median_of_candidate_medians": 0.5039416707787954
+    }
+  },
+  "symmetry_lag_suffixes": [
+    "level_lag1",
+    "level_lag3",
+    "level_lag6",
+    "delta_lag1_3",
+    "mean6_lag1",
+    "sd6_lag1",
+    "spread_lag1",
+    "gradient_lag1",
+    "coverage_lag1"
+  ],
+  "symmetry_now_suffixes": [
+    "level",
+    "delta",
+    "spread",
+    "gradient",
+    "coverage"
+  ],
+  "shape_cost": "squared standardized mean difference + squared standardized SD difference + mean squared hourly shape difference",
+  "temporal_checks": [
+    "all future activity perturbed after training, earlier features identical",
+    "current neighbor perturbation leaves lagged arms and shared controls unchanged",
+    "next bin's lagged neighbor feature responds",
+    "near/far feature values agree with same reducer",
+    "seven previous days' same-slot scaling independently reconstructed",
+    "joint target/near/far current perturbation leaves macro exactly unchanged"
+  ],
+  "matching_sha256": "a87491f877a72acedb4c0d092efdf03c6d5f9ba1def8bec23bc574996fdcb841"
+}

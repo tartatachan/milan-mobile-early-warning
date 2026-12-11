@@ -1,0 +1,10 @@
+.venv*/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+.DS_Store
+local-results/
+research/stage2/results/cache/
+research/data/**/daily/
+research/data/daily/

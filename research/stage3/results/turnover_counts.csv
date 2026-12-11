@@ -1,0 +1,16 @@
+scope,arm_a,arm_b,events,a_early,b_early,both,a_only,b_only,neither,all_three,a_only_below_threshold,a_only_cooldown,a_only_quota,a_only_mixed,b_only_below_threshold,b_only_cooldown,b_only_quota,b_only_mixed
+fold1,v2_fixed,v3_quantile,440,14,19,11,3,8,418,9,2,1,0,0,1,3,2,2
+fold1,v2_fixed,v3_feedback,440,14,15,9,5,6,420,9,4,1,0,0,1,3,1,1
+fold1,v3_quantile,v3_feedback,440,19,15,15,4,0,421,9,4,0,0,0,0,0,0,0
+fold2,v2_fixed,v3_quantile,422,31,16,14,17,2,389,10,15,2,0,0,1,1,0,0
+fold2,v2_fixed,v3_feedback,422,31,15,12,19,3,388,10,14,2,3,0,2,1,0,0
+fold2,v3_quantile,v3_feedback,422,16,15,11,5,4,402,10,0,1,3,1,3,1,0,0
+fold3,v2_fixed,v3_quantile,241,13,13,12,1,1,227,9,1,0,0,0,1,0,0,0
+fold3,v2_fixed,v3_feedback,241,13,13,10,3,3,225,9,0,0,3,0,3,0,0,0
+fold3,v3_quantile,v3_feedback,241,13,13,10,3,3,225,9,0,0,3,0,3,0,0,0
+pooled_oof,v2_fixed,v3_quantile,1103,58,48,37,21,11,1034,28,18,3,0,0,3,4,2,2
+pooled_oof,v2_fixed,v3_feedback,1103,58,43,31,27,12,1033,28,18,3,6,0,6,4,1,1
+pooled_oof,v3_quantile,v3_feedback,1103,48,43,36,12,7,1048,28,4,1,6,1,6,1,0,0
+holiday,v2_fixed,v3_quantile,83,4,7,2,2,5,74,2,0,1,1,0,5,0,0,0
+holiday,v2_fixed,v3_feedback,83,4,6,2,2,4,75,2,0,1,1,0,4,0,0,0
+holiday,v3_quantile,v3_feedback,83,7,6,6,1,0,76,2,0,1,0,0,0,0,0,0
